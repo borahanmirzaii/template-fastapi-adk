@@ -1,5 +1,9 @@
 # ADK Dev Environment Manager
 
+> FastAPI template with Google ADK (Agent Development Kit). Production-ready local-first AI agent development platform with Supabase, n8n, and Langfuse integration.
+
+![Template](https://img.shields.io/badge/template-backend-blue?style=flat-square)
+
 A production-ready local-first AI agent development platform that serves as your **personal AI assistant for managing development environments**.
 
 ## 🎯 Use Case: AI-Powered Dev Environment Manager
